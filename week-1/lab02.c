@@ -8,7 +8,7 @@ int main()
 {
   float radius = 1.5;
   //-------------------
-  double volume = (double)4 / 3 * PI * radius * radius * radius;
+  float volume = 4.0 / 3 * PI * radius * radius * radius;
 
 
 
